@@ -1,3 +1,4 @@
 Welcome to the bdpicp8 wiki!
 ![](https://github.com/anmisha25/bdpicp8/blob/master/icp8ss1.PNG)
 ![](https://github.com/anmisha25/bdpicp8/blob/master/icp8ss2.PNG)
+![](https://github.com/anmisha25/bdpicp8/blob/master/icp8ss3.PNG)
